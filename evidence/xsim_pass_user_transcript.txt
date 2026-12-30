@@ -1,0 +1,5 @@
+Hello from uBee on Arty A7
+
+PASS: tb_design_1_hello
+$finish called at time : 29511385 ns : File "C:/uBee/HW1/RTL_files/sim_1/tb_design_1_hello.sv" Line 171
+run: Time (s): cpu = 00:00:35 ; elapsed = 00:04:08 . Memory (MB): peak = 1846.508 ; gain = 0.477

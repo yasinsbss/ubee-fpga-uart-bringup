@@ -1,0 +1,2 @@
+PASS: interrupt_order_manager: 65536 binary vectors checked
+RTL_files/sim_1/tb_interrupt_order_manager.sv:19: $finish called at 65536000 (1ps)

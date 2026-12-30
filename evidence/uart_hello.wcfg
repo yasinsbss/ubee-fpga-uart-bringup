@@ -1,0 +1,147 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<wave_config>
+   <wave_state>
+   </wave_state>
+   <db_ref_list>
+      <db_ref path="tb_design_1_hello_behav.wdb" id="1">
+         <top_modules>
+            <top_module name="\$unit_uBee_alu_sv_4080433325 " />
+            <top_module name="glbl" />
+            <top_module name="ipif_pkg" />
+            <top_module name="lib_pkg" />
+            <top_module name="tb_design_1_hello" />
+         </top_modules>
+      </db_ref>
+   </db_ref_list>
+   <zoom_setting>
+      <ZoomStartTime time="0.000000000 ms"></ZoomStartTime>
+      <ZoomEndTime time="16.650000001 ms"></ZoomEndTime>
+      <Cursor1Time time="0.000000000 ms"></Cursor1Time>
+   </zoom_setting>
+   <column_width_setting>
+      <NameColumnWidth column_width="340"></NameColumnWidth>
+      <ValueColumnWidth column_width="155"></ValueColumnWidth>
+   </column_width_setting>
+   <WVObjectSize size="30" />
+   <wvobject fp_name="/tb_design_1_hello/HELLO" type="array">
+      <obj_property name="ElementShortName">HELLO[0:27][7:0]</obj_property>
+      <obj_property name="ObjectShortName">HELLO[0:27][7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_design_1_hello/clk_100MHz" type="logic">
+      <obj_property name="ElementShortName">clk_100MHz</obj_property>
+      <obj_property name="ObjectShortName">clk_100MHz</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_design_1_hello/reset_rtl_0" type="logic">
+      <obj_property name="ElementShortName">reset_rtl_0</obj_property>
+      <obj_property name="ObjectShortName">reset_rtl_0</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_design_1_hello/uart_rxd" type="logic">
+      <obj_property name="ElementShortName">uart_rxd</obj_property>
+      <obj_property name="ObjectShortName">uart_rxd</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_design_1_hello/uart_txd" type="logic">
+      <obj_property name="ElementShortName">uart_txd</obj_property>
+      <obj_property name="ObjectShortName">uart_txd</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_design_1_hello/i" type="array">
+      <obj_property name="ElementShortName">i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_design_1_hello/state_q" type="array">
+      <obj_property name="ElementShortName">state_q[1:0]</obj_property>
+      <obj_property name="ObjectShortName">state_q[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_design_1_hello/tick_q" type="array">
+      <obj_property name="ElementShortName">tick_q[31:0]</obj_property>
+      <obj_property name="ObjectShortName">tick_q[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_design_1_hello/bit_idx_q" type="array">
+      <obj_property name="ElementShortName">bit_idx_q[31:0]</obj_property>
+      <obj_property name="ObjectShortName">bit_idx_q[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_design_1_hello/shift_q" type="array">
+      <obj_property name="ElementShortName">shift_q[7:0]</obj_property>
+      <obj_property name="ObjectShortName">shift_q[7:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_design_1_hello/rx_q" type="logic">
+      <obj_property name="ElementShortName">rx_q</obj_property>
+      <obj_property name="ObjectShortName">rx_q</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_design_1_hello/rx_d1_q" type="logic">
+      <obj_property name="ElementShortName">rx_d1_q</obj_property>
+      <obj_property name="ObjectShortName">rx_d1_q</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_design_1_hello/char_valid" type="logic">
+      <obj_property name="ElementShortName">char_valid</obj_property>
+      <obj_property name="ObjectShortName">char_valid</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_design_1_hello/char_byte" type="array">
+      <obj_property name="ElementShortName">char_byte[7:0]</obj_property>
+      <obj_property name="ObjectShortName">char_byte[7:0]</obj_property>
+      <obj_property name="Radix">ASCIIRADIX</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_design_1_hello/char_idx_q" type="array">
+      <obj_property name="ElementShortName">char_idx_q[31:0]</obj_property>
+      <obj_property name="ObjectShortName">char_idx_q[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_design_1_hello/fail_q" type="logic">
+      <obj_property name="ElementShortName">fail_q</obj_property>
+      <obj_property name="ObjectShortName">fail_q</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_design_1_hello/done_q" type="logic">
+      <obj_property name="ElementShortName">done_q</obj_property>
+      <obj_property name="ObjectShortName">done_q</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_design_1_hello/timeout_cycles" type="array">
+      <obj_property name="ElementShortName">timeout_cycles[31:0]</obj_property>
+      <obj_property name="ObjectShortName">timeout_cycles[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_design_1_hello/cycle_i" type="array">
+      <obj_property name="ElementShortName">cycle_i[31:0]</obj_property>
+      <obj_property name="ObjectShortName">cycle_i[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_design_1_hello/CLK_HZ" type="array">
+      <obj_property name="ElementShortName">CLK_HZ[31:0]</obj_property>
+      <obj_property name="ObjectShortName">CLK_HZ[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_design_1_hello/BAUD" type="array">
+      <obj_property name="ElementShortName">BAUD[31:0]</obj_property>
+      <obj_property name="ObjectShortName">BAUD[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_design_1_hello/BIT_TICKS" type="array">
+      <obj_property name="ElementShortName">BIT_TICKS[31:0]</obj_property>
+      <obj_property name="ObjectShortName">BIT_TICKS[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_design_1_hello/HALF_BIT" type="array">
+      <obj_property name="ElementShortName">HALF_BIT[31:0]</obj_property>
+      <obj_property name="ObjectShortName">HALF_BIT[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_design_1_hello/EXPECT_CHARS" type="array">
+      <obj_property name="ElementShortName">EXPECT_CHARS[31:0]</obj_property>
+      <obj_property name="ObjectShortName">EXPECT_CHARS[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_design_1_hello/RESET_CYCLES" type="array">
+      <obj_property name="ElementShortName">RESET_CYCLES[31:0]</obj_property>
+      <obj_property name="ObjectShortName">RESET_CYCLES[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_design_1_hello/TIMEOUT_MS" type="array">
+      <obj_property name="ElementShortName">TIMEOUT_MS[31:0]</obj_property>
+      <obj_property name="ObjectShortName">TIMEOUT_MS[31:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_design_1_hello/ST_IDLE" type="array">
+      <obj_property name="ElementShortName">ST_IDLE[1:0]</obj_property>
+      <obj_property name="ObjectShortName">ST_IDLE[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_design_1_hello/ST_START" type="array">
+      <obj_property name="ElementShortName">ST_START[1:0]</obj_property>
+      <obj_property name="ObjectShortName">ST_START[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_design_1_hello/ST_DATA" type="array">
+      <obj_property name="ElementShortName">ST_DATA[1:0]</obj_property>
+      <obj_property name="ObjectShortName">ST_DATA[1:0]</obj_property>
+   </wvobject>
+   <wvobject fp_name="/tb_design_1_hello/ST_STOP" type="array">
+      <obj_property name="ElementShortName">ST_STOP[1:0]</obj_property>
+      <obj_property name="ObjectShortName">ST_STOP[1:0]</obj_property>
+   </wvobject>
+</wave_config>

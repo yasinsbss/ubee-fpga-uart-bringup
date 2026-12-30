@@ -1,0 +1,2 @@
+PASS: uBee_native_bram: 12 checks (init, read-only, byte strobes, bounds, backpressure)
+RTL_files/sim_1/tb_bram_hw1.sv:72: $finish called at 286000 (1ps)
